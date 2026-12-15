@@ -9,6 +9,16 @@ The 2B specialist configurations are provided, but **the 2B specialists have
 not been trained**. The [engineering report](docs/REPORT.md) separates measured
 results, estimates and work that has not run.
 
+## Design and authorship
+*Added 15 December 2026.*
+
+The research question is mine: how storage, quality and runtime trade off when weights are limited to -1, 0 and +1. I designed the experiments; AI coding agents (Claude) wrote the code, with their commits marked Co-Authored-By. I reviewed and merged the changes. My own programming language is Java.
+
+My design decisions:
+- Train each ternary model against a dense twin with identical data and schedule.
+- Split the work into three specialists (TriCode, TriMath, TriReason).
+- Fine-tune the ternary BitNet 2B base rather than train 2B models from scratch.
+
 ## What is here
 
 | Component | Scope |
